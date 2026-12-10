@@ -1,0 +1,227 @@
+
+version: 2
+
+models:
+
+  # ==========================================
+  # TABLE DE FAITS : OBSERVATIONS MÉTÉOROLOGIQUES
+  # ==========================================
+
+  - name: fct_weather_observations
+    description: Table de faits contenant les observations météorologiques provenant d'Infoclimat et de Weather Underground. Grain _ une station, une source et un instant d'observation.
+
+    columns:
+
+      - name: observation_key
+        description: Clé primaire technique de l'observation.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: station_key
+        description: Clé étrangère vers la dimension des stations.
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_weather_stations')
+              field: station_key
+
+      - name: date_key
+        description: Clé étrangère vers la dimension calendrier.
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
+
+      - name: source_key
+        description: Clé étrangère vers la dimension des sources.
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_weather_sources')
+              field: source_key
+
+      - name: source_name
+        description: Nom de la source météorologique.
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - infoclimat
+                - weather_underground_fr
+                - weather_underground_be
+
+      - name: observed_at
+        description: Date et heure de l'observation.
+        data_tests:
+          - not_null
+
+      - name: temperature_c
+        description: Température en degrés Celsius.
+
+      - name: dew_point_c
+        description: Point de rosée en degrés Celsius.
+
+      - name: humidity_pct
+        description: Humidité relative en pourcentage.
+
+      - name: wind_speed_kmh
+        description: Vitesse du vent en km/h.
+
+      - name: wind_gust_kmh
+        description: Rafales de vent en km/h.
+
+      - name: wind_direction_deg
+        description: Direction du vent en degrés.
+
+      - name: pressure_hpa
+        description: Pression atmosphérique en hPa.
+
+      - name: precipitation_1h_mm
+        description: Précipitations sur une heure en mm.
+
+      - name: precipitation_3h_mm
+        description: Précipitations sur trois heures en mm.
+
+      - name: precipitation_rate_mm_h
+        description: Intensité des précipitations en mm/h.
+
+      - name: precipitation_accum_mm
+        description: Cumul des précipitations en mm.
+
+      - name: uv_index
+        description: Indice ultraviolet.
+
+      - name: solar_w_m2
+        description: Rayonnement solaire en W/m².
+
+      - name: is_any_outlier
+        description: Indique si au moins une mesure est signalée comme outlier.
+        data_tests:
+          - not_null
+
+
+  # ==========================================
+  # DIMENSION : STATIONS MÉTÉOROLOGIQUES
+  # ==========================================
+
+  - name: dim_weather_stations
+    description: Dimension contenant les informations descriptives des stations météorologiques.
+
+    columns:
+
+      - name: station_key
+        description: Clé primaire technique de la station.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: station_natural_key
+        description: Clé naturelle de la station.
+        data_tests:
+          - not_null
+
+      - name: station_id
+        description: Identifiant de la station dans la source.
+        data_tests:
+          - not_null
+
+      - name: source_name
+        description: Source associée à la station.
+        data_tests:
+          - not_null
+
+      - name: station_type
+        description: Type de station météorologique.
+        data_tests:
+          - accepted_values:
+              values:
+                - Amateur
+                - Unknown
+
+
+  # ==========================================
+  # DIMENSION : SOURCES MÉTÉOROLOGIQUES
+  # ==========================================
+
+  - name: dim_weather_sources
+    description: Dimension référençant les différentes sources de données météorologiques.
+
+    columns:
+
+      - name: source_key
+        description: Clé primaire technique de la source.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: source_name
+        description: Identifiant de la source.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: source_label
+        description: Libellé lisible de la source.
+        data_tests:
+          - not_null
+
+
+  # ==========================================
+  # DIMENSION : CALENDRIER
+  # ==========================================
+
+  - name: dim_date
+    description: Dimension calendrier contenant une ligne par jour entre la première et la dernière observation.
+
+    columns:
+
+      - name: date_key
+        description: Clé primaire au format YYYYMMDD.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: full_date
+        description: Date complète.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: year
+        description: Année.
+
+      - name: quarter
+        description: Trimestre.
+
+      - name: month
+        description: Numéro du mois.
+
+      - name: month_name
+        description: Nom du mois.
+
+      - name: week_of_year
+        description: Numéro de semaine.
+
+      - name: day_of_month
+        description: Jour du mois.
+
+      - name: day_of_week
+        description: Jour de la semaine au format ISO.
+
+      - name: day_name
+        description: Nom du jour.
+
+      - name: is_weekend
+        description: Indique si le jour est un samedi ou dimanche.
+
+      - name: season
+        description: Saison météorologique.
+        data_tests:
+          - accepted_values:
+              values:
+                - Winter
+                - Spring
+                - Summer
+                - Autumn

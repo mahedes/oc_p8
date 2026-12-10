@@ -1,0 +1,52 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: "Données brutes collectées par Airbyte"
+
+    tables:
+      - name: infoclimat
+        identifier: _airbyte_raw_infoclimat
+        description: "Données météorologiques provenant d'Infoclimat"
+        columns:
+          - name: _airbyte_ab_id
+            data_tests:
+              - not_null
+              - unique
+          - name: _airbyte_data
+            data_tests:
+              - not_null
+          - name: _airbyte_emitted_at
+            data_tests:
+              - not_null
+
+      - name: weather_underground_be
+        identifier: _airbyte_raw_weather_underground_be
+        description: "Données météorologiques de Weather Underground Belgique"
+        columns:
+          - name: _airbyte_ab_id
+            data_tests:
+              - not_null
+              - unique
+          - name: _airbyte_data
+            data_tests:
+              - not_null
+          - name: _airbyte_emitted_at
+            data_tests:
+              - not_null
+
+      - name: weather_underground_fr
+        identifier: _airbyte_raw_weather_underground_fr
+        description: "Données météorologiques de Weather Underground France"
+        columns:
+          - name: _airbyte_ab_id
+            data_tests:
+              - not_null
+              - unique
+          - name: _airbyte_data
+            data_tests:
+              - not_null
+          - name: _airbyte_emitted_at
+            data_tests:
+              - not_null

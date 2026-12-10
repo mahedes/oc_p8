@@ -1,0 +1,59 @@
+version: 2
+
+seeds:
+
+  - name: weather_underground_stations
+    description: "Référentiel des stations météorologiques Weather Underground en France et en Belgique."
+
+    columns:
+
+      - name: station_id
+        description: "Identifiant unique de la station météorologique."
+        data_tests:
+          - unique
+          - not_null
+
+      - name: station_name
+        description: "Nom de la station météorologique."
+        data_tests:
+          - not_null
+
+      - name: latitude
+        description: "Latitude géographique de la station."
+        data_tests:
+          - not_null
+
+      - name: longitude
+        description: "Longitude géographique de la station."
+        data_tests:
+          - not_null
+
+      - name: elevation_m
+        description: "Altitude de la station en mètres."
+        data_tests:
+          - not_null
+
+      - name: city
+        description: "Ville où se trouve la station."
+        data_tests:
+          - not_null
+
+      - name: state
+        description: "État ou région administrative de la station."
+
+      - name: hardware
+        description: "Type de matériel utilisé par la station."
+        data_tests:
+          - not_null
+
+      - name: software
+        description: "Logiciel utilisé pour transmettre les observations."
+        data_tests:
+          - not_null
+
+      - name: country
+        description: "Pays où se trouve la station."
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['France', 'Belgique']

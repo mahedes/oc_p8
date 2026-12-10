@@ -1,0 +1,405 @@
+
+version: 2
+
+models:
+
+  # --------------------------------------------------
+  # INFOCLIMAT
+  # --------------------------------------------------
+
+  - name: int_infoclimat
+    description: >
+      Modèle intermédiaire Infoclimat. Il extrait et harmonise
+      les données météorologiques, standardise les noms de colonnes
+      et les unités de mesure, et identifie les valeurs physiquement
+      impossibles ou invalides.
+
+    columns:
+
+      - name: airbyte_raw_id
+        description: Identifiant unique de l'enregistrement brut Airbyte.
+        data_tests:
+          - not_null
+
+      - name: extracted_at
+        description: Date et heure d'extraction des données.
+        data_tests:
+          - not_null
+
+      - name: source_name
+        description: Nom de la source météorologique.
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['infoclimat']
+
+      - name: station_id
+        description: Identifiant de la station météorologique Infoclimat.
+        data_tests:
+          - not_null
+
+      - name: station_key
+        description: Clé naturelle identifiant la station et sa source.
+        data_tests:
+          - not_null
+
+      - name: station_name
+        description: Nom de la station météorologique.
+
+      - name: city
+        description: Ville associée à la station, si disponible.
+
+      - name: country
+        description: Pays de localisation de la station.
+
+      - name: observed_at
+        description: Date et heure de l'observation météorologique.
+        data_tests:
+          - not_null
+
+      - name: temperature_c
+        description: Température de l'air en degrés Celsius.
+
+      - name: dew_point_c
+        description: Température du point de rosée en degrés Celsius.
+
+      - name: humidity_pct
+        description: Humidité relative de l'air en pourcentage.
+
+      - name: wind_speed_kmh
+        description: Vitesse du vent en kilomètres par heure.
+
+      - name: wind_gust_kmh
+        description: Vitesse des rafales de vent en kilomètres par heure.
+
+      - name: wind_direction_deg
+        description: Direction du vent en degrés.
+
+      - name: pressure_hpa
+        description: Pression atmosphérique en hectopascals.
+
+      - name: precipitation_1h_mm
+        description: Quantité de précipitations sur une heure en millimètres.
+
+      - name: precipitation_3h_mm
+        description: Quantité de précipitations sur trois heures en millimètres.
+
+      - name: is_any_outlier
+        description: >
+          Indicateur global signalant si au moins une mesure
+          météorologique est identifiée comme invalide.
+        data_tests:
+          - not_null
+
+
+  # --------------------------------------------------
+  # WEATHER UNDERGROUND FRANCE
+  # --------------------------------------------------
+
+  - name: int_weather_underground_fr
+    description: >
+      Modèle intermédiaire Weather Underground France.
+      Il harmonise les observations météorologiques, convertit
+      les unités impériales en unités métriques et identifie
+      les valeurs physiquement impossibles ou invalides.
+
+    columns:
+
+      - name: airbyte_raw_id
+        description: Identifiant unique de l'enregistrement brut Airbyte.
+        data_tests:
+          - not_null
+
+      - name: extracted_at
+        description: Date et heure d'extraction des données.
+        data_tests:
+          - not_null
+
+      - name: source_name
+        description: Nom de la source météorologique.
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['weather_underground_fr']
+
+      - name: station_id
+        description: Identifiant de la station Weather Underground France.
+        data_tests:
+          - not_null
+
+      - name: station_key
+        description: Clé naturelle identifiant la station et sa source.
+        data_tests:
+          - not_null
+
+      - name: station_name
+        description: Nom de la station météorologique.
+
+      - name: city
+        description: Ville associée à la station.
+
+      - name: country
+        description: Pays de localisation de la station.
+
+      - name: observed_at
+        description: Date et heure de l'observation météorologique.
+        data_tests:
+          - not_null
+
+      - name: temperature_c
+        description: Température de l'air en degrés Celsius.
+
+      - name: dew_point_c
+        description: Température du point de rosée en degrés Celsius.
+
+      - name: humidity_pct
+        description: Humidité relative de l'air en pourcentage.
+
+      - name: wind_speed_kmh
+        description: Vitesse du vent en kilomètres par heure.
+
+      - name: wind_gust_kmh
+        description: Vitesse des rafales de vent en kilomètres par heure.
+
+      - name: wind_direction_deg
+        description: Direction du vent en degrés.
+
+      - name: pressure_hpa
+        description: Pression atmosphérique en hectopascals.
+
+      - name: precipitation_1h_mm
+        description: Quantité de précipitations sur une heure en millimètres.
+
+      - name: precipitation_3h_mm
+        description: Quantité de précipitations sur trois heures en millimètres.
+
+      - name: is_any_outlier
+        description: >
+          Indicateur global signalant si au moins une mesure
+          météorologique est identifiée comme invalide.
+        data_tests:
+          - not_null
+
+
+  # --------------------------------------------------
+  # WEATHER UNDERGROUND BELGIQUE
+  # --------------------------------------------------
+
+  - name: int_weather_underground_be
+    description: >
+      Modèle intermédiaire Weather Underground Belgique.
+      Il harmonise les observations météorologiques, convertit
+      les unités impériales en unités métriques et identifie
+      les valeurs physiquement impossibles ou invalides.
+
+    columns:
+
+      - name: airbyte_raw_id
+        description: Identifiant unique de l'enregistrement brut Airbyte.
+        data_tests:
+          - not_null
+
+      - name: extracted_at
+        description: Date et heure d'extraction des données.
+        data_tests:
+          - not_null
+
+      - name: source_name
+        description: Nom de la source météorologique.
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['weather_underground_be']
+
+      - name: station_id
+        description: Identifiant de la station Weather Underground Belgique.
+        data_tests:
+          - not_null
+
+      - name: station_key
+        description: Clé naturelle identifiant la station et sa source.
+        data_tests:
+          - not_null
+
+      - name: station_name
+        description: Nom de la station météorologique.
+
+      - name: city
+        description: Ville associée à la station.
+
+      - name: country
+        description: Pays de localisation de la station.
+
+      - name: observed_at
+        description: Date et heure de l'observation météorologique.
+        data_tests:
+          - not_null
+
+      - name: temperature_c
+        description: Température de l'air en degrés Celsius.
+
+      - name: dew_point_c
+        description: Température du point de rosée en degrés Celsius.
+
+      - name: humidity_pct
+        description: Humidité relative de l'air en pourcentage.
+
+      - name: wind_speed_kmh
+        description: Vitesse du vent en kilomètres par heure.
+
+      - name: wind_gust_kmh
+        description: Vitesse des rafales de vent en kilomètres par heure.
+
+      - name: wind_direction_deg
+        description: Direction du vent en degrés.
+
+      - name: pressure_hpa
+        description: Pression atmosphérique en hectopascals.
+
+      - name: precipitation_1h_mm
+        description: Quantité de précipitations sur une heure en millimètres.
+
+      - name: precipitation_3h_mm
+        description: Quantité de précipitations sur trois heures en millimètres.
+
+      - name: is_any_outlier
+        description: >
+          Indicateur global signalant si au moins une mesure
+          météorologique est identifiée comme invalide.
+        data_tests:
+          - not_null
+
+
+  # --------------------------------------------------
+  # UNION DES TROIS SOURCES
+  # --------------------------------------------------
+
+  - name: int_weather_all
+    description: >
+      Modèle intermédiaire consolidant les observations météorologiques
+      d'Infoclimat, de Weather Underground France et de Weather Underground
+      Belgique dans un schéma commun. Les mesures sont harmonisées
+      dans les mêmes unités afin de faciliter leur exploitation
+      dans les modèles analytiques.
+
+    columns:
+
+      - name: airbyte_raw_id
+        description: Identifiant de l'enregistrement brut Airbyte.
+        data_tests:
+          - not_null
+
+      - name: extracted_at
+        description: Date et heure d'extraction des données.
+        data_tests:
+          - not_null
+
+      - name: source_name
+        description: Source d'origine de l'observation météorologique.
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - 'infoclimat'
+                - 'weather_underground_fr'
+                - 'weather_underground_be'
+
+      - name: station_id
+        description: Identifiant de la station dans sa source d'origine.
+        data_tests:
+          - not_null
+
+      - name: station_key
+        description: Clé naturelle identifiant la station et sa source.
+        data_tests:
+          - not_null
+
+      - name: station_name
+        description: Nom de la station météorologique.
+
+      - name: city
+        description: Ville associée à la station, si disponible.
+
+      - name: country
+        description: Pays de localisation de la station.
+
+      - name: observed_at
+        description: Date et heure de l'observation météorologique.
+        data_tests:
+          - not_null
+
+      - name: temperature_c
+        description: Température de l'air en degrés Celsius.
+
+      - name: dew_point_c
+        description: Température du point de rosée en degrés Celsius.
+
+      - name: humidity_pct
+        description: Humidité relative de l'air en pourcentage.
+
+      - name: wind_speed_kmh
+        description: Vitesse du vent en kilomètres par heure.
+
+      - name: wind_gust_kmh
+        description: Vitesse des rafales de vent en kilomètres par heure.
+
+      - name: wind_direction_deg
+        description: Direction du vent en degrés.
+
+      - name: pressure_hpa
+        description: Pression atmosphérique en hectopascals.
+
+      - name: precipitation_1h_mm
+        description: Quantité de précipitations sur une heure en millimètres.
+
+      - name: precipitation_3h_mm
+        description: Quantité de précipitations sur trois heures en millimètres.
+
+      - name: precipitation_rate_mm_h
+        description: Intensité des précipitations en millimètres par heure.
+
+      - name: precipitation_accum_mm
+        description: Cumul des précipitations en millimètres.
+
+      - name: uv_index
+        description: Indice ultraviolet.
+
+      - name: solar_w_m2
+        description: Puissance du rayonnement solaire en watts par mètre carré.
+
+      - name: is_temperature_outlier
+        description: Indique si la température est identifiée comme invalide.
+
+      - name: is_dew_point_outlier
+        description: Indique si le point de rosée est identifié comme invalide.
+
+      - name: is_humidity_outlier
+        description: Indique si l'humidité relative est identifiée comme invalide.
+
+      - name: is_wind_speed_outlier
+        description: Indique si la vitesse du vent est identifiée comme invalide.
+
+      - name: is_wind_gust_outlier
+        description: Indique si la vitesse des rafales est identifiée comme invalide.
+
+      - name: is_wind_direction_outlier
+        description: Indique si la direction du vent est identifiée comme invalide.
+
+      - name: is_pressure_outlier
+        description: Indique si la pression atmosphérique est identifiée comme invalide.
+
+      - name: is_precipitation_outlier
+        description: Indique si une mesure de précipitation est identifiée comme invalide.
+
+      - name: is_uv_outlier
+        description: Indique si l'indice UV est identifié comme invalide.
+
+      - name: is_solar_outlier
+        description: Indique si le rayonnement solaire est identifié comme invalide.
+
+      - name: is_any_outlier
+        description: >
+          Indicateur global signalant si au moins une mesure météorologique
+          est identifiée comme invalide.
+        data_tests:
+          - not_null

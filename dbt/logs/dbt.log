@@ -1,0 +1,389 @@
+[0m11:53:59.250823 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffffb1e4cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffffaeed150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffffaeecbd0>]}
+
+
+============================== 11:53:59.260009 | d3982c70-5040-4c89-997c-3163102690f6 ==============================
+[0m11:53:59.260009 [info ] [MainThread]: Running with dbt=1.8.3
+[0m11:53:59.260619 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'debug': 'False', 'log_path': 'logs', 'fail_fast': 'False', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'log_format': 'default', 'invocation_command': 'dbt init forecast', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m11:53:59.265416 [debug] [MainThread]: Starter project path: /usr/local/lib/python3.11/site-packages/dbt/include/starter_project
+[0m11:53:59.272174 [info ] [MainThread]: 
+Your new dbt project "forecast" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:53:59.272479 [info ] [MainThread]: Setting up your profile.
+[0m11:54:22.840577 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 23.62453, "process_user_time": 0.676998, "process_kernel_time": 0.03405, "process_mem_max_rss": "108932", "process_out_blocks": "67", "process_in_blocks": "0"}
+[0m11:54:22.842694 [debug] [MainThread]: Command `dbt init` succeeded at 11:54:22.842328 after 23.63 seconds
+[0m11:54:22.843776 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffffaeb0150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffffb1e4cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ffffebc87d0>]}
+[0m11:54:22.844709 [debug] [MainThread]: Flushing usage events
+[0m13:45:21.924750 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9fa8d010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9da82050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9da951d0>]}
+
+
+============================== 13:45:21.926022 | 8875b71d-c623-4d73-9024-f1a8d83e4b8e ==============================
+[0m13:45:21.926022 [info ] [MainThread]: Running with dbt=1.8.3
+[0m13:45:21.926302 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'profiles_dir': '/usr/app', 'log_path': 'logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt debug', 'log_format': 'default', 'introspect': 'True', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m13:45:21.929317 [info ] [MainThread]: dbt version: 1.8.3
+[0m13:45:21.929548 [info ] [MainThread]: python version: 3.11.18
+[0m13:45:21.929809 [info ] [MainThread]: python path: /usr/local/bin/python3.11
+[0m13:45:21.930023 [info ] [MainThread]: os info: Linux-7.0.14-linuxkit-aarch64-with-glibc2.41
+[0m13:45:21.947114 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m13:45:21.947357 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m13:45:21.947549 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m13:45:21.947844 [info ] [MainThread]: adapter type: postgres
+[0m13:45:21.948000 [info ] [MainThread]: adapter version: 1.8.2
+[0m13:45:21.948210 [info ] [MainThread]: Configuration:
+[0m13:45:21.948410 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:45:21.948578 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:45:21.948742 [info ] [MainThread]: Required dependencies:
+[0m13:45:21.948923 [debug] [MainThread]: Executing "git --help"
+[0m13:45:21.951469 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:45:21.951646 [debug] [MainThread]: STDERR: "b''"
+[0m13:45:21.951781 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:45:21.951970 [info ] [MainThread]: Connection:
+[0m13:45:21.952168 [info ] [MainThread]:   host: postgres
+[0m13:45:21.952350 [info ] [MainThread]:   port: 5432
+[0m13:45:21.952502 [info ] [MainThread]:   user: greenandcoop
+[0m13:45:21.952666 [info ] [MainThread]:   database: forecast
+[0m13:45:21.952817 [info ] [MainThread]:   schema: public
+[0m13:45:21.952969 [info ] [MainThread]:   connect_timeout: 10
+[0m13:45:21.953112 [info ] [MainThread]:   role: None
+[0m13:45:21.953268 [info ] [MainThread]:   search_path: None
+[0m13:45:21.953451 [info ] [MainThread]:   keepalives_idle: 0
+[0m13:45:21.953610 [info ] [MainThread]:   sslmode: None
+[0m13:45:21.953780 [info ] [MainThread]:   sslcert: None
+[0m13:45:21.953966 [info ] [MainThread]:   sslkey: None
+[0m13:45:21.954108 [info ] [MainThread]:   sslrootcert: None
+[0m13:45:21.954266 [info ] [MainThread]:   application_name: dbt
+[0m13:45:21.954424 [info ] [MainThread]:   retries: 1
+[0m13:45:21.954659 [info ] [MainThread]: Registered adapter: postgres=1.8.2
+[0m13:45:21.973328 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m13:45:21.989563 [debug] [MainThread]: Using postgres connection "debug"
+[0m13:45:21.989792 [debug] [MainThread]: On debug: select 1 as id
+[0m13:45:21.989939 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:45:21.995002 [debug] [MainThread]: SQL status: SELECT 1 in 0.005 seconds
+[0m13:45:21.995353 [debug] [MainThread]: On debug: Close
+[0m13:45:21.995504 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:45:21.995739 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:45:21.996010 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </usr/app/dbt_project.yml> not found
+
+[0m13:45:21.996480 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 0.09029725, "process_user_time": 0.399905, "process_kernel_time": 0.138002, "process_mem_max_rss": "107376", "process_out_blocks": "12", "command_success": false, "process_in_blocks": "0"}
+[0m13:45:21.996689 [debug] [MainThread]: Command `dbt debug` failed at 13:45:21.996651 after 0.09 seconds
+[0m13:45:21.996845 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m13:45:21.996987 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9da8c650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9d954e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffa2571490>]}
+[0m13:45:21.997121 [debug] [MainThread]: Flushing usage events
+[0m13:46:04.063684 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9f1aee90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9f1adcd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9f1ad310>]}
+
+
+============================== 13:46:04.064738 | 59afd36a-dbd8-4c98-97bd-015846441f8d ==============================
+[0m13:46:04.064738 [info ] [MainThread]: Running with dbt=1.8.3
+[0m13:46:04.065137 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': 'logs', 'debug': 'False', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt debug', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m13:46:04.067721 [info ] [MainThread]: dbt version: 1.8.3
+[0m13:46:04.067914 [info ] [MainThread]: python version: 3.11.18
+[0m13:46:04.068157 [info ] [MainThread]: python path: /usr/local/bin/python3.11
+[0m13:46:04.068356 [info ] [MainThread]: os info: Linux-7.0.14-linuxkit-aarch64-with-glibc2.41
+[0m13:46:04.088163 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m13:46:04.088446 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m13:46:04.088728 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m13:46:04.089050 [info ] [MainThread]: adapter type: postgres
+[0m13:46:04.089239 [info ] [MainThread]: adapter version: 1.8.2
+[0m13:46:04.089479 [info ] [MainThread]: Configuration:
+[0m13:46:04.089632 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:46:04.089860 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:46:04.090013 [info ] [MainThread]: Required dependencies:
+[0m13:46:04.090185 [debug] [MainThread]: Executing "git --help"
+[0m13:46:04.091242 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:46:04.091406 [debug] [MainThread]: STDERR: "b''"
+[0m13:46:04.091531 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:46:04.091696 [info ] [MainThread]: Connection:
+[0m13:46:04.091902 [info ] [MainThread]:   host: postgres
+[0m13:46:04.092056 [info ] [MainThread]:   port: 5432
+[0m13:46:04.092212 [info ] [MainThread]:   user: greenandcoop
+[0m13:46:04.092416 [info ] [MainThread]:   database: forecast
+[0m13:46:04.092574 [info ] [MainThread]:   schema: public
+[0m13:46:04.092720 [info ] [MainThread]:   connect_timeout: 10
+[0m13:46:04.092924 [info ] [MainThread]:   role: None
+[0m13:46:04.093085 [info ] [MainThread]:   search_path: None
+[0m13:46:04.093231 [info ] [MainThread]:   keepalives_idle: 0
+[0m13:46:04.093408 [info ] [MainThread]:   sslmode: None
+[0m13:46:04.093583 [info ] [MainThread]:   sslcert: None
+[0m13:46:04.093728 [info ] [MainThread]:   sslkey: None
+[0m13:46:04.093881 [info ] [MainThread]:   sslrootcert: None
+[0m13:46:04.094033 [info ] [MainThread]:   application_name: dbt
+[0m13:46:04.094167 [info ] [MainThread]:   retries: 1
+[0m13:46:04.094369 [info ] [MainThread]: Registered adapter: postgres=1.8.2
+[0m13:46:04.111167 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m13:46:04.120207 [debug] [MainThread]: Using postgres connection "debug"
+[0m13:46:04.120382 [debug] [MainThread]: On debug: select 1 as id
+[0m13:46:04.120484 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:46:04.124765 [debug] [MainThread]: SQL status: SELECT 1 in 0.004 seconds
+[0m13:46:04.125112 [debug] [MainThread]: On debug: Close
+[0m13:46:04.125256 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:46:04.125468 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:46:04.125656 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </usr/app/dbt_project.yml> not found
+
+[0m13:46:04.126042 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 0.08006358, "process_user_time": 0.414041, "process_kernel_time": 0.126012, "process_mem_max_rss": "109360", "process_out_blocks": "12", "command_success": false, "process_in_blocks": "0"}
+[0m13:46:04.126257 [debug] [MainThread]: Command `dbt debug` failed at 13:46:04.126225 after 0.08 seconds
+[0m13:46:04.126385 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m13:46:04.126525 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9f1ae650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9dded690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffa3c91210>]}
+[0m13:46:04.126667 [debug] [MainThread]: Flushing usage events
+[0m13:46:53.177111 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff80010450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff7e157390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff7e155350>]}
+
+
+============================== 13:46:53.178633 | e96749ec-c247-4a90-9fd8-7374baa3250d ==============================
+[0m13:46:53.178633 [info ] [MainThread]: Running with dbt=1.8.3
+[0m13:46:53.178995 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'version_check': 'True', 'log_path': 'logs', 'profiles_dir': '/usr/app', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m13:46:53.181960 [info ] [MainThread]: dbt version: 1.8.3
+[0m13:46:53.182166 [info ] [MainThread]: python version: 3.11.18
+[0m13:46:53.182398 [info ] [MainThread]: python path: /usr/local/bin/python3.11
+[0m13:46:53.182622 [info ] [MainThread]: os info: Linux-7.0.14-linuxkit-aarch64-with-glibc2.41
+[0m13:46:53.200338 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m13:46:53.200647 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m13:46:53.200867 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m13:46:53.201145 [info ] [MainThread]: adapter type: postgres
+[0m13:46:53.201306 [info ] [MainThread]: adapter version: 1.8.2
+[0m13:46:53.201546 [info ] [MainThread]: Configuration:
+[0m13:46:53.201731 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:46:53.201939 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:46:53.202149 [info ] [MainThread]: Required dependencies:
+[0m13:46:53.202296 [debug] [MainThread]: Executing "git --help"
+[0m13:46:53.203511 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:46:53.203742 [debug] [MainThread]: STDERR: "b''"
+[0m13:46:53.203880 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:46:53.204032 [info ] [MainThread]: Connection:
+[0m13:46:53.204226 [info ] [MainThread]:   host: postgres
+[0m13:46:53.204370 [info ] [MainThread]:   port: 5432
+[0m13:46:53.204556 [info ] [MainThread]:   user: greenandcoop
+[0m13:46:53.204713 [info ] [MainThread]:   database: forecast
+[0m13:46:53.204870 [info ] [MainThread]:   schema: public
+[0m13:46:53.205038 [info ] [MainThread]:   connect_timeout: 10
+[0m13:46:53.205223 [info ] [MainThread]:   role: None
+[0m13:46:53.205378 [info ] [MainThread]:   search_path: None
+[0m13:46:53.205545 [info ] [MainThread]:   keepalives_idle: 0
+[0m13:46:53.205668 [info ] [MainThread]:   sslmode: None
+[0m13:46:53.205818 [info ] [MainThread]:   sslcert: None
+[0m13:46:53.206006 [info ] [MainThread]:   sslkey: None
+[0m13:46:53.206218 [info ] [MainThread]:   sslrootcert: None
+[0m13:46:53.206374 [info ] [MainThread]:   application_name: dbt
+[0m13:46:53.206535 [info ] [MainThread]:   retries: 1
+[0m13:46:53.206772 [info ] [MainThread]: Registered adapter: postgres=1.8.2
+[0m13:46:53.224426 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m13:46:53.239056 [debug] [MainThread]: Using postgres connection "debug"
+[0m13:46:53.239296 [debug] [MainThread]: On debug: select 1 as id
+[0m13:46:53.239472 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:46:53.247685 [debug] [MainThread]: SQL status: SELECT 1 in 0.008 seconds
+[0m13:46:53.248455 [debug] [MainThread]: On debug: Close
+[0m13:46:53.248769 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:46:53.249138 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:46:53.249435 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </usr/app/dbt_project.yml> not found
+
+[0m13:46:53.250113 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 0.09091971, "process_user_time": 0.387264, "process_kernel_time": 0.128095, "process_mem_max_rss": "107500", "process_out_blocks": "12", "command_success": false, "process_in_blocks": "0"}
+[0m13:46:53.250342 [debug] [MainThread]: Command `dbt debug` failed at 13:46:53.250312 after 0.09 seconds
+[0m13:46:53.250515 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m13:46:53.250722 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff7e00c650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff7e017090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff7cc41dd0>]}
+[0m13:46:53.250943 [debug] [MainThread]: Flushing usage events
+[0m13:47:39.031993 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9df21e10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9ec54a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9df21810>]}
+
+
+============================== 13:47:39.033415 | 3d7f272b-3b30-46b7-821b-814d2580ad2f ==============================
+[0m13:47:39.033415 [info ] [MainThread]: Running with dbt=1.8.3
+[0m13:47:39.033749 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'logs', 'version_check': 'True', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt debug', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m13:47:39.036787 [info ] [MainThread]: dbt version: 1.8.3
+[0m13:47:39.037015 [info ] [MainThread]: python version: 3.11.18
+[0m13:47:39.037229 [info ] [MainThread]: python path: /usr/local/bin/python3.11
+[0m13:47:39.037441 [info ] [MainThread]: os info: Linux-7.0.14-linuxkit-aarch64-with-glibc2.41
+[0m13:47:39.054527 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m13:47:39.054767 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m13:47:39.054987 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m13:47:39.055259 [info ] [MainThread]: adapter type: postgres
+[0m13:47:39.055435 [info ] [MainThread]: adapter version: 1.8.2
+[0m13:47:39.055745 [info ] [MainThread]: Configuration:
+[0m13:47:39.055914 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:47:39.056100 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:47:39.056277 [info ] [MainThread]: Required dependencies:
+[0m13:47:39.056446 [debug] [MainThread]: Executing "git --help"
+[0m13:47:39.057596 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:47:39.057796 [debug] [MainThread]: STDERR: "b''"
+[0m13:47:39.057910 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:47:39.058049 [info ] [MainThread]: Connection:
+[0m13:47:39.058234 [info ] [MainThread]:   host: postgres
+[0m13:47:39.058385 [info ] [MainThread]:   port: 5432
+[0m13:47:39.058547 [info ] [MainThread]:   user: greenandcoop
+[0m13:47:39.058842 [info ] [MainThread]:   database: forecast
+[0m13:47:39.059107 [info ] [MainThread]:   schema: public
+[0m13:47:39.059312 [info ] [MainThread]:   connect_timeout: 10
+[0m13:47:39.059472 [info ] [MainThread]:   role: None
+[0m13:47:39.059638 [info ] [MainThread]:   search_path: None
+[0m13:47:39.059810 [info ] [MainThread]:   keepalives_idle: 0
+[0m13:47:39.059949 [info ] [MainThread]:   sslmode: None
+[0m13:47:39.060093 [info ] [MainThread]:   sslcert: None
+[0m13:47:39.060294 [info ] [MainThread]:   sslkey: None
+[0m13:47:39.060445 [info ] [MainThread]:   sslrootcert: None
+[0m13:47:39.060605 [info ] [MainThread]:   application_name: dbt
+[0m13:47:39.060756 [info ] [MainThread]:   retries: 1
+[0m13:47:39.061005 [info ] [MainThread]: Registered adapter: postgres=1.8.2
+[0m13:47:39.078677 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m13:47:39.088772 [debug] [MainThread]: Using postgres connection "debug"
+[0m13:47:39.088956 [debug] [MainThread]: On debug: select 1 as id
+[0m13:47:39.089083 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:47:39.096720 [debug] [MainThread]: SQL status: SELECT 1 in 0.008 seconds
+[0m13:47:39.097102 [debug] [MainThread]: On debug: Close
+[0m13:47:39.097253 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:47:39.097432 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:47:39.097656 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </usr/app/dbt_project.yml> not found
+
+[0m13:47:39.098056 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 0.08445588, "process_user_time": 0.421977, "process_kernel_time": 0.114264, "process_mem_max_rss": "107524", "process_out_blocks": "12", "command_success": false, "process_in_blocks": "0"}
+[0m13:47:39.098277 [debug] [MainThread]: Command `dbt debug` failed at 13:47:39.098238 after 0.08 seconds
+[0m13:47:39.098437 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m13:47:39.098570 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9df4f810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9cb65a10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffa2a11490>]}
+[0m13:47:39.098724 [debug] [MainThread]: Flushing usage events
+[0m15:51:04.183718 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9b760ad0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffa01b2550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9b9534d0>]}
+
+
+============================== 15:51:04.185223 | c2f16265-f526-46bb-8c39-d13bfb2c3b8f ==============================
+[0m15:51:04.185223 [info ] [MainThread]: Running with dbt=1.8.3
+[0m15:51:04.185477 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'version_check': 'True', 'log_path': 'logs', 'debug': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt seed --full-refresh', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m15:51:04.185704 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /usr/app/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:51:04.186525 [debug] [MainThread]: Resource report: {"command_name": "seed", "command_wall_clock_time": 0.020848375, "process_user_time": 0.381672, "process_kernel_time": 0.08515, "process_mem_max_rss": "91392", "process_out_blocks": "3", "command_success": false, "process_in_blocks": "0"}
+[0m15:51:04.186749 [debug] [MainThread]: Command `dbt seed` failed at 15:51:04.186703 after 0.02 seconds
+[0m15:51:04.186948 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9b77b5d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9b77b090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffa0251150>]}
+[0m15:51:04.187138 [debug] [MainThread]: Flushing usage events
+[0m16:26:37.722754 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff81e124d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff83deb1d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff83e01450>]}
+
+
+============================== 16:26:37.725810 | d157c05f-15ec-472d-83a2-e18fa7f5d922 ==============================
+[0m16:26:37.725810 [info ] [MainThread]: Running with dbt=1.8.3
+[0m16:26:37.726084 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'warn_error': 'None', 'log_path': 'logs', 'debug': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'introspect': 'True', 'invocation_command': 'dbt init forecast', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m16:26:37.731757 [info ] [MainThread]: A project called forecast already exists here.
+[0m16:26:37.732256 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.025713667, "process_user_time": 0.421538, "process_kernel_time": 0.096122, "process_mem_max_rss": "92672", "process_in_blocks": "99512", "process_out_blocks": "1658"}
+[0m16:26:37.732472 [debug] [MainThread]: Command `dbt init` succeeded at 16:26:37.732430 after 0.03 seconds
+[0m16:26:37.732655 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff81e3f290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff81e1c250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff82d19c50>]}
+[0m16:26:37.732795 [debug] [MainThread]: Flushing usage events
+[0m16:41:24.160261 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff835c1490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff83723050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff837230d0>]}
+
+
+============================== 16:41:24.161242 | 177fdcdb-ccf9-42be-a8ec-7cca7d6ab6e0 ==============================
+[0m16:41:24.161242 [info ] [MainThread]: Running with dbt=1.8.3
+[0m16:41:24.161475 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/usr/app', 'version_check': 'True', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'invocation_command': 'dbt run', 'send_anonymous_usage_stats': 'True'}
+[0m16:41:24.161747 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /usr/app/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m16:41:24.162122 [debug] [MainThread]: Resource report: {"command_name": "run", "command_wall_clock_time": 0.019208292, "process_user_time": 0.352287, "process_kernel_time": 0.043035, "process_mem_max_rss": "91392", "process_out_blocks": "3", "command_success": false, "process_in_blocks": "0"}
+[0m16:41:24.162332 [debug] [MainThread]: Command `dbt run` failed at 16:41:24.162283 after 0.02 seconds
+[0m16:41:24.162497 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff835f3d90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff835f45d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff880b0690>]}
+[0m16:41:24.162658 [debug] [MainThread]: Flushing usage events
+[0m10:10:55.721994 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffb14c6cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffb15e6ed0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffb1683590>]}
+
+
+============================== 10:10:55.723234 | da0c2e0a-1bdc-40ee-9a54-df0d15366eef ==============================
+[0m10:10:55.723234 [info ] [MainThread]: Running with dbt=1.8.3
+[0m10:10:55.723501 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'profiles_dir': '/usr/app', 'log_path': 'logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt run --select +int_weather_underground_be --full-refresh', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m10:10:55.723754 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /usr/app/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m10:10:55.724158 [debug] [MainThread]: Resource report: {"command_name": "run", "command_wall_clock_time": 0.019006375, "process_user_time": 0.360362, "process_kernel_time": 0.061231, "process_mem_max_rss": "91380", "process_out_blocks": "3", "command_success": false, "process_in_blocks": "0"}
+[0m10:10:55.724372 [debug] [MainThread]: Command `dbt run` failed at 10:10:55.724339 after 0.02 seconds
+[0m10:10:55.724505 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffb15e6ed0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffb15e7190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffb5f81450>]}
+[0m10:10:55.724634 [debug] [MainThread]: Flushing usage events
+[0m10:19:30.559061 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffae1c3fd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffae1c3d10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffae19e010>]}
+
+
+============================== 10:19:30.562524 | 3e0294ae-0fe9-44cd-a4eb-76d11e94e238 ==============================
+[0m10:19:30.562524 [info ] [MainThread]: Running with dbt=1.8.3
+[0m10:19:30.562800 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'version_check': 'True', 'log_path': 'logs', 'debug': 'False', 'profiles_dir': '/usr/app', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt compile --select int_infoclimat', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m10:19:30.563082 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /usr/app/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m10:19:30.563441 [debug] [MainThread]: Resource report: {"command_name": "compile", "command_wall_clock_time": 0.020015541, "process_user_time": 0.36044, "process_kernel_time": 0.055067, "process_mem_max_rss": "93240", "process_out_blocks": "3", "command_success": false, "process_in_blocks": "0"}
+[0m10:19:30.563686 [debug] [MainThread]: Command `dbt compile` failed at 10:19:30.563650 after 0.02 seconds
+[0m10:19:30.563872 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffae383e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffae1c5010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffb2c81050>]}
+[0m10:19:30.564029 [debug] [MainThread]: Flushing usage events
+[0m14:25:04.112232 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9755fc90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff97906dd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff973cb390>]}
+
+
+============================== 14:25:04.115339 | 42fbee73-5782-4fd5-aa1e-998fd17dca82 ==============================
+[0m14:25:04.115339 [info ] [MainThread]: Running with dbt=1.8.3
+[0m14:25:04.115630 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': 'logs', 'profiles_dir': '/usr/app', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'invocation_command': 'dbt debug', 'static_parser': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m14:25:04.118366 [info ] [MainThread]: dbt version: 1.8.3
+[0m14:25:04.118570 [info ] [MainThread]: python version: 3.11.18
+[0m14:25:04.118789 [info ] [MainThread]: python path: /usr/local/bin/python3.11
+[0m14:25:04.119002 [info ] [MainThread]: os info: Linux-7.0.14-linuxkit-aarch64-with-glibc2.41
+[0m14:25:04.137033 [info ] [MainThread]: Using profiles dir at /usr/app
+[0m14:25:04.137326 [info ] [MainThread]: Using profiles.yml file at /usr/app/profiles.yml
+[0m14:25:04.137545 [info ] [MainThread]: Using dbt_project.yml file at /usr/app/dbt_project.yml
+[0m14:25:04.137883 [info ] [MainThread]: adapter type: postgres
+[0m14:25:04.138096 [info ] [MainThread]: adapter version: 1.8.2
+[0m14:25:04.138411 [info ] [MainThread]: Configuration:
+[0m14:25:04.138593 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m14:25:04.138771 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m14:25:04.138934 [info ] [MainThread]: Required dependencies:
+[0m14:25:04.139176 [debug] [MainThread]: Executing "git --help"
+[0m14:25:04.141637 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:25:04.141844 [debug] [MainThread]: STDERR: "b''"
+[0m14:25:04.142008 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:25:04.142202 [info ] [MainThread]: Connection:
+[0m14:25:04.142424 [info ] [MainThread]:   host: postgres
+[0m14:25:04.142660 [info ] [MainThread]:   port: 5432
+[0m14:25:04.142839 [info ] [MainThread]:   user: greenandcoop
+[0m14:25:04.143042 [info ] [MainThread]:   database: forecast
+[0m14:25:04.143179 [info ] [MainThread]:   schema: public
+[0m14:25:04.143395 [info ] [MainThread]:   connect_timeout: 10
+[0m14:25:04.143537 [info ] [MainThread]:   role: None
+[0m14:25:04.143695 [info ] [MainThread]:   search_path: None
+[0m14:25:04.143894 [info ] [MainThread]:   keepalives_idle: 0
+[0m14:25:04.144107 [info ] [MainThread]:   sslmode: None
+[0m14:25:04.144259 [info ] [MainThread]:   sslcert: None
+[0m14:25:04.144421 [info ] [MainThread]:   sslkey: None
+[0m14:25:04.144613 [info ] [MainThread]:   sslrootcert: None
+[0m14:25:04.144768 [info ] [MainThread]:   application_name: dbt
+[0m14:25:04.144947 [info ] [MainThread]:   retries: 1
+[0m14:25:04.145150 [info ] [MainThread]: Registered adapter: postgres=1.8.2
+[0m14:25:04.164264 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m14:25:04.176330 [debug] [MainThread]: Using postgres connection "debug"
+[0m14:25:04.176526 [debug] [MainThread]: On debug: select 1 as id
+[0m14:25:04.176660 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:25:04.187806 [debug] [MainThread]: SQL status: SELECT 1 in 0.011 seconds
+[0m14:25:04.188156 [debug] [MainThread]: On debug: Close
+[0m14:25:04.188307 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m14:25:04.188507 [info ] [MainThread]: [31m1 check failed:[0m
+[0m14:25:04.188713 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </usr/app/dbt_project.yml> not found
+
+[0m14:25:04.189638 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 0.093374416, "process_user_time": 0.44425, "process_kernel_time": 0.12792, "process_mem_max_rss": "109364", "process_in_blocks": "12752", "process_out_blocks": "1700", "command_success": false}
+[0m14:25:04.189843 [debug] [MainThread]: Command `dbt debug` failed at 14:25:04.189811 after 0.09 seconds
+[0m14:25:04.190004 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m14:25:04.190177 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9755f610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9755fed0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffff9bda1410>]}
+[0m14:25:04.190342 [debug] [MainThread]: Flushing usage events

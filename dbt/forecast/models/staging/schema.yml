@@ -1,0 +1,251 @@
+version: 2
+
+models:
+
+  # ==================================
+  # INFOCLIMAT
+  # ==================================
+
+  - name: stg_infoclimat
+    description: "Modèle de staging contenant les observations météorologiques horaires provenant de l'API Infoclimat. Les données JSON brutes sont extraites, nettoyées, typées et dédupliquées afin de conserver une observation par station et par instant."
+
+    columns:
+
+      - name: airbyte_raw_id
+        description: "Identifiant unique de l'enregistrement brut généré par Airbyte lors de l'extraction des données."
+        data_tests:
+          - not_null
+
+      - name: extracted_at
+        description: "Date et heure auxquelles les données ont été extraites et transmises par Airbyte."
+        data_tests:
+          - not_null
+
+      - name: station_id
+        description: "Identifiant unique de la station météorologique fournie par Infoclimat. Permet d'identifier l'origine de chaque observation."
+        data_tests:
+          - not_null
+
+      - name: observed_at
+        description: "Date et heure auxquelles l'observation météorologique a été réalisée, converties en UTC."
+        data_tests:
+          - not_null
+
+      - name: humidity_pct
+        description: "Humidité relative de l'air exprimée en pourcentage. Représente la quantité de vapeur d'eau présente dans l'air par rapport à sa capacité maximale."
+
+      - name: precipitation_1h_mm
+        description: "Quantité de précipitations accumulées au cours de la dernière heure, exprimée en millimètres."
+
+      - name: precipitation_3h_mm
+        description: "Quantité de précipitations accumulées au cours des trois dernières heures, exprimée en millimètres."
+
+      - name: pressure_hpa
+        description: "Pression atmosphérique mesurée par la station météorologique, exprimée en hectopascals (hPa)."
+
+      - name: wind_speed_kmh
+        description: "Vitesse moyenne du vent mesurée par la station, exprimée en kilomètres par heure (km/h)."
+
+      - name: temperature_c
+        description: "Température de l'air mesurée par la station météorologique, exprimée en degrés Celsius (°C)."
+
+      - name: wind_gust_kmh
+        description: "Vitesse maximale des rafales de vent mesurée par la station, exprimée en kilomètres par heure (km/h)."
+
+      - name: dew_point_c
+        description: "Température du point de rosée, exprimée en degrés Celsius (°C). Elle correspond à la température à laquelle l'air doit être refroidi pour atteindre la saturation en humidité."
+
+      - name: wind_direction_deg
+        description: "Direction d'où provient le vent, exprimée en degrés par rapport au nord géographique."
+
+      - name: station_name
+        description: "Nom de la station météorologique associé à son identifiant, récupéré depuis les métadonnées Infoclimat."
+
+      - name: latitude
+        description: "Coordonnée géographique indiquant la position nord-sud de la station"
+
+      - name: longitude
+        description: "Coordonnée géographique indiquant la position est-ouest de la station"
+
+      - name: elevation
+        description: "Altitude de la station météorologique par rapport au niveau de référence, exprimée en mètres."
+
+
+  # ==================================
+  # WEATHER UNDERGROUND FRANCE
+  # ==================================
+
+  - name: stg_weather_underground_fr
+    description: "Modèle de staging contenant les observations météorologiques de la station Weather Underground située à La Madeleine, en France. Les données brutes sont extraites du JSON, nettoyées, converties en types numériques"
+
+    columns:
+
+      - name: airbyte_raw_id
+        description: "Identifiant de l'enregistrement brut généré par Airbyte lors de l'extraction des données."
+        data_tests:
+          - not_null
+
+      - name: station_id
+        description: "Identifiant de la station météorologique Weather Underground. Identifie la station française associée aux observations."
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('weather_underground_stations')
+              field: station_id
+
+      - name: extracted_at
+        description: "Date et heure auxquelles les données météorologiques ont été récupérées par Airbyte."
+        data_tests:
+          - not_null
+
+      - name: observed_at
+        description: "Date et heure réelles de l'observation météorologique. L'heure locale Europe/Paris est convertie en timestamp avec fuseau horaire."
+        data_tests:
+          - not_null
+
+      - name: temperature_f
+        description: "Température de l'air mesurée par la station, exprimée en degrés Fahrenheit (°F)."
+
+      - name: dew_point_f
+        description: "Température du point de rosée, exprimée en degrés Fahrenheit (°F)."
+
+      - name: humidity_pct
+        description: "Humidité relative de l'air exprimée en pourcentage (%)."
+
+      - name: wind_direction
+        description: "Direction d'où provient le vent, représentée sous forme de texte (N, NE, E, SE, S, SW, W ou NW, selon les valeurs fournies)."
+
+      - name: wind_speed_mph
+        description: "Vitesse moyenne du vent mesurée par la station, exprimée en miles par heure (mph)."
+
+      - name: wind_gust_mph
+        description: "Vitesse maximale des rafales de vent mesurée par la station, exprimée en miles par heure (mph)."
+
+      - name: pressure_inhg
+        description: "Pression atmosphérique mesurée par la station, exprimée en pouces de mercure (inHg)."
+
+      - name: precip_rate_in_h
+        description: "Intensité des précipitations, exprimée en pouces par heure (in/h)."
+
+      - name: precip_accum_in
+        description: "Quantité cumulée de précipitations, exprimée en pouces (in)."
+
+      - name: uv_index
+        description: "Indice ultraviolet (UV) mesurant l'intensité du rayonnement ultraviolet solaire."
+
+      - name: solar_w_m2
+        description: "Puissance du rayonnement solaire mesurée par la station, exprimée en watts par mètre carré (W/m²)."
+
+      - name: station_name
+        description: "Nom de la station météorologique, récupéré depuis le référentiel des stations Weather Underground."
+
+      - name: latitude
+        description: "Latitude géographique de la station en degrés décimaux."
+
+      - name: longitude
+        description: "Longitude géographique de la station en degrés décimaux."
+
+      - name: elevation_m
+        description: "Altitude de la station météorologique par rapport au niveau de référence, exprimée en mètres."
+
+      - name: city
+        description: "Ville dans laquelle se trouve la station météorologique."
+
+      - name: hardware
+        description: "Type ou modèle du matériel utilisé par la station météorologique."
+
+      - name: software
+        description: "Logiciel utilisé par la station pour collecter et transmettre les données météorologiques."
+
+      - name: country
+        description: "Pays dans lequel se trouve la station météorologique."
+
+
+  # ==================================
+  # WEATHER UNDERGROUND BELGIQUE
+  # ==================================
+
+  - name: stg_weather_underground_be
+    description: "Modèle de staging contenant les observations météorologiques de la station Weather Underground WeerstationBS, située à Ichtegem en Belgique. Les données brutes sont extraites du JSON, nettoyées, converties en types numériques et dédupliquées."
+
+    columns:
+
+      - name: airbyte_raw_id
+        description: "Identifiant de l'enregistrement brut généré par Airbyte lors de l'extraction des données."
+        data_tests:
+          - not_null
+
+      - name: station_id
+        description: "Identifiant de la station météorologique Weather Underground. Identifie la station belge associée aux observations."
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('weather_underground_stations')
+              field: station_id
+
+      - name: extracted_at
+        description: "Date et heure auxquelles les données météorologiques ont été récupérées par Airbyte."
+        data_tests:
+          - not_null
+
+      - name: observed_at
+        description: "Date et heure réelles de l'observation météorologique. L'heure locale Europe/Paris est convertie en timestamp avec fuseau horaire."
+        data_tests:
+          - not_null
+
+      - name: temperature_f
+        description: "Température de l'air mesurée par la station, exprimée en degrés Fahrenheit (°F)."
+
+      - name: dew_point_f
+        description: "Température du point de rosée, exprimée en degrés Fahrenheit (°F)."
+
+      - name: humidity_pct
+        description: "Humidité relative de l'air exprimée en pourcentage (%)."
+
+      - name: wind_direction
+        description: "Direction d'où provient le vent, représentée sous forme de texte (N, NE, E, SE, S, SW, W ou NW, selon les valeurs fournies)."
+
+      - name: wind_speed_mph
+        description: "Vitesse moyenne du vent mesurée par la station, exprimée en miles par heure (mph)."
+
+      - name: wind_gust_mph
+        description: "Vitesse maximale des rafales de vent mesurée par la station, exprimée en miles par heure (mph)."
+
+      - name: pressure_inhg
+        description: "Pression atmosphérique mesurée par la station, exprimée en pouces de mercure (inHg)."
+
+      - name: precip_rate_in_h
+        description: "Intensité des précipitations, exprimée en pouces par heure (in/h)."
+
+      - name: precip_accum_in
+        description: "Quantité cumulée de précipitations, exprimée en pouces (in)."
+
+      - name: uv_index
+        description: "Indice ultraviolet (UV) mesurant l'intensité du rayonnement ultraviolet solaire."
+
+      - name: solar_w_m2
+        description: "Puissance du rayonnement solaire mesurée par la station, exprimée en watts par mètre carré (W/m²)."
+
+      - name: station_name
+        description: "Nom de la station météorologique, récupéré depuis le référentiel des stations Weather Underground."
+
+      - name: latitude
+        description: "Latitude géographique de la station en degrés décimaux."
+
+      - name: longitude
+        description: "Longitude géographique de la station en degrés décimaux."
+
+      - name: elevation_m
+        description: "Altitude de la station météorologique par rapport au niveau de référence, exprimée en mètres."
+
+      - name: city
+        description: "Ville dans laquelle se trouve la station météorologique."
+
+      - name: hardware
+        description: "Type ou modèle du matériel utilisé par la station météorologique."
+
+      - name: software
+        description: "Logiciel utilisé par la station pour collecter et transmettre les données météorologiques."
+
+      - name: country
+        description: "Pays dans lequel se trouve la station météorologique."
